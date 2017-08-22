@@ -2,7 +2,7 @@
 
 `check_ssl_cert` is a Nagios plugin to check the CA and validity of an X.509 certificate
 
-see the [INSTALL](https://github.com/matteocorti/nagios_plugins/blob/master/check_ssl_cert/INSTALL) file for installation instructions
+see the [INSTALL](https://github.com/matteocorti/check_ssl_cert/blob/master/INSTALL) file for installation instructions
 
 ## Usage
     
